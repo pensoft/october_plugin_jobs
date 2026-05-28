@@ -1,0 +1,35 @@
+columns:
+    id:
+        label: ID
+        invisible: true
+    job:
+        label: Job
+        relation: job
+        select: title
+        searchable: true
+        sortable: true
+    name:
+        label: From
+        searchable: true
+        sortable: true
+    email:
+        label: Email
+        searchable: true
+        sortable: true
+    phone:
+        label: Phone
+        searchable: true
+        invisible: true
+    message:
+        label: Message
+        type: text
+        cssClass: nowrap-cell
+    user:
+        label: Account
+        relation: user
+        select: concat(name, ' <', email, '>')
+        invisible: true
+    created_at:
+        label: Received
+        type: datetime
+        sortable: true

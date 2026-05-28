@@ -1,0 +1,45 @@
+v1.0.0:
+    - Initial release of Pensoft.Jobs.
+    - create_job_types_table.php
+    - create_work_modes_table.php
+    - create_fundings_table.php
+    - create_job_functions_table.php
+    - create_career_stages_table.php
+    - create_jobs_table.php
+    - create_job_funding_pivot_table.php
+    - create_job_work_mode_pivot_table.php
+    - create_job_function_pivot_table.php
+    - create_job_career_stage_pivot_table.php
+    - seed_job_types.php
+    - seed_work_modes.php
+    - seed_fundings.php
+
+v1.0.1:
+    - Add unique slug column auto-generated from job title.
+    - add_slug_to_jobs_table.php
+
+v1.0.2:
+    - Add vacancies count and country FK (RainLab.Location).
+    - add_vacancies_and_country_to_jobs.php
+
+v1.0.3:
+    - Add start_date, end_date, apply_via and external website fields.
+    - add_dates_and_apply_to_jobs.php
+
+v1.0.4:
+    - Seed the 8 default career stages (Bachelor’s … ECR).
+    - seed_career_stages.php
+
+v1.0.5:
+    - Store "Send us a message" submissions (Figma 901:4184) including the optional file attachment.
+    - create_job_messages_table.php
+
+v1.0.6:
+    - Add Work physical presence lookup (Remote, On location, Hybrid).
+    - create_work_physical_presences_table.php
+    - seed_work_physical_presences.php
+
+v1.0.7:
+    - Make Work physical presence a single-select belongsTo on jobs (drop the earlier pivot).
+    - add_work_physical_presence_to_jobs.php
+    - drop_job_work_physical_presence_pivot_table.php

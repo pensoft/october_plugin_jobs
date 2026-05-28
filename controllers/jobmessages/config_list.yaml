@@ -1,0 +1,13 @@
+title: Job messages
+list: $/pensoft/jobs/models/jobmessage/columns.yaml
+modelClass: Pensoft\Jobs\Models\JobMessage
+recordUrl: pensoft/jobs/jobmessages/update/:id
+noRecordsMessage: backend::lang.list.no_records
+recordsPerPage: 30
+showSetup: true
+showSorting: true
+showCheckboxes: true
+defaultSort: { column: created_at, direction: desc }
+toolbar:
+    buttons: list_toolbar
+    search: { prompt: backend::lang.list.search_prompt }

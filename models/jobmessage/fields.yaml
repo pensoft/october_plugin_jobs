@@ -1,0 +1,56 @@
+# Form fields for viewing a submitted job message in the backend.
+# Everything is rendered read-only (disabled) on purpose — these are
+# captured submissions, not records hosts edit by hand. The attachment
+# (System.File) is exposed via the standard fileupload field so admins
+# can preview and download it.
+
+fields:
+    received:
+        label: Received
+        type: partial
+        path: $/pensoft/jobs/controllers/jobmessages/_field_received.htm
+        span: left
+        cssClass: field-no-label
+
+    job_link:
+        label: Opportunity
+        type: partial
+        path: $/pensoft/jobs/controllers/jobmessages/_field_job_link.htm
+        span: right
+
+    name:
+        label: Full name
+        type: text
+        span: left
+        disabled: true
+
+    email:
+        label: Email
+        type: text
+        span: right
+        disabled: true
+
+    phone:
+        label: Phone
+        type: text
+        span: left
+        disabled: true
+
+    user:
+        label: Account
+        type: partial
+        path: $/pensoft/jobs/controllers/jobmessages/_field_user.htm
+        span: right
+
+    message:
+        label: Message
+        type: textarea
+        size: large
+        disabled: true
+
+    attachment:
+        label: Attachment
+        type: fileupload
+        mode: file
+        useCaption: false
+        thumb: 64

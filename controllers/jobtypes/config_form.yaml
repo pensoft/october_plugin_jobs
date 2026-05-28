@@ -1,0 +1,12 @@
+name: Job type
+form: $/pensoft/jobs/models/jobtype/fields.yaml
+modelClass: Pensoft\Jobs\Models\JobType
+defaultRedirect: pensoft/jobs/jobtypes
+create:
+    title: New job type
+    redirect: pensoft/jobs/jobtypes/update/:id
+    redirectClose: pensoft/jobs/jobtypes
+update:
+    title: Edit job type
+    redirect: pensoft/jobs/jobtypes
+    redirectClose: pensoft/jobs/jobtypes

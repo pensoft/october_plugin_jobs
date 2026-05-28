@@ -1,0 +1,6 @@
+<?php if ($model->user): ?>
+    <?= e($model->user->name) ?><?= $model->user->surname ? ' ' . e($model->user->surname) : '' ?>
+    <span style="color:#9aa3ad;">&lt;<?= e($model->user->email) ?>&gt;</span>
+<?php else: ?>
+    <span style="color:#9aa3ad;">— guest —</span>
+<?php endif ?>

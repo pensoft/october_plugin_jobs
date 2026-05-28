@@ -1,0 +1,12 @@
+name: Work modes
+form: $/pensoft/jobs/models/workmode/fields.yaml
+modelClass: Pensoft\Jobs\Models\WorkMode
+defaultRedirect: pensoft/jobs/workmodes
+create:
+    title: New Work modes
+    redirect: pensoft/jobs/workmodes/update/:id
+    redirectClose: pensoft/jobs/workmodes
+update:
+    title: Edit Work modes
+    redirect: pensoft/jobs/workmodes
+    redirectClose: pensoft/jobs/workmodes

@@ -1,0 +1,10 @@
+scopes:
+    job_type:
+        label: Job type
+        modelClass: Pensoft\Jobs\Models\JobType
+        nameFrom: title
+        conditions: job_type_id in (:filtered)
+    is_active:
+        label: Active only
+        type: checkbox
+        conditions: is_active = 1

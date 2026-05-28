@@ -1,0 +1,23 @@
+/* Highlight job rows in the backend list by activation state:
+   active = green, inactive (pending review) = red.
+   Applied via Jobs::listInjectRowClass(). */
+
+tr.pensoft-job-row--active > td {
+    background-color: #e9f7e1 !important;
+}
+tr.pensoft-job-row--active:hover > td {
+    background-color: #dcefcf !important;
+}
+tr.pensoft-job-row--active > td:first-child {
+    box-shadow: inset 3px 0 0 #4caf50;
+}
+
+tr.pensoft-job-row--inactive > td {
+    background-color: #fbe7e7 !important;
+}
+tr.pensoft-job-row--inactive:hover > td {
+    background-color: #f5d5d5 !important;
+}
+tr.pensoft-job-row--inactive > td:first-child {
+    box-shadow: inset 3px 0 0 #e53935;
+}

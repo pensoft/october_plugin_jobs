@@ -1,0 +1,12 @@
+name: Funding types
+form: $/pensoft/jobs/models/funding/fields.yaml
+modelClass: Pensoft\Jobs\Models\Funding
+defaultRedirect: pensoft/jobs/fundings
+create:
+    title: New Funding types
+    redirect: pensoft/jobs/fundings/update/:id
+    redirectClose: pensoft/jobs/fundings
+update:
+    title: Edit Funding types
+    redirect: pensoft/jobs/fundings
+    redirectClose: pensoft/jobs/fundings

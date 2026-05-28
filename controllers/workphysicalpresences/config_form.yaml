@@ -1,0 +1,12 @@
+name: Work physical presence
+form: $/pensoft/jobs/models/workphysicalpresence/fields.yaml
+modelClass: Pensoft\Jobs\Models\WorkPhysicalPresence
+defaultRedirect: pensoft/jobs/workphysicalpresences
+create:
+    title: New Work physical presence
+    redirect: pensoft/jobs/workphysicalpresences/update/:id
+    redirectClose: pensoft/jobs/workphysicalpresences
+update:
+    title: Edit Work physical presence
+    redirect: pensoft/jobs/workphysicalpresences
+    redirectClose: pensoft/jobs/workphysicalpresences

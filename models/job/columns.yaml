@@ -1,0 +1,40 @@
+columns:
+    id:
+        label: ID
+        invisible: true
+    sort_order:
+        label: Order
+        sortable: true
+        invisible: true
+    title:
+        label: Title
+        searchable: true
+        sortable: true
+    job_type:
+        label: Type
+        relation: job_type
+        select: title
+        searchable: true
+        sortable: true
+    organiser:
+        label: Organiser
+        searchable: true
+        sortable: true
+    location:
+        label: Location
+        searchable: true
+        sortable: true
+    is_active:
+        label: Active
+        type: switch
+        sortable: true
+    user:
+        label: Posted by
+        relation: user
+        select: concat(name, ' <', email, '>')
+        searchable: true
+    created_at:
+        label: Created
+        type: datetime
+        sortable: true
+        invisible: true

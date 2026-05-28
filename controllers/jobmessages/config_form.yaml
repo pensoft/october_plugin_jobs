@@ -1,0 +1,8 @@
+name: Job message
+form: $/pensoft/jobs/models/jobmessage/fields.yaml
+modelClass: Pensoft\Jobs\Models\JobMessage
+defaultRedirect: pensoft/jobs/jobmessages
+update:
+    title: View message
+    redirect: pensoft/jobs/jobmessages
+    redirectClose: pensoft/jobs/jobmessages

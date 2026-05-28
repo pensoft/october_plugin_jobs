@@ -1,0 +1,221 @@
+tabs:
+    fields:
+        title:
+            tab: Details
+            label: Title
+            span: left
+            required: true
+
+        slug:
+            tab: Details
+            label: Slug
+            span: right
+            preset:
+                field: title
+                type: slug
+            commentAbove: Auto-generated from the title. Used in the public URL.
+
+        description:
+            tab: Details
+            label: Description
+            type: richeditor
+            size: large
+            span: full
+
+        organiser:
+            tab: Details
+            label: Organiser
+            span: left
+
+        organiser_logo:
+            tab: Details
+            label: Organiser logo
+            type: fileupload
+            mode: image
+            imageWidth: 200
+            imageHeight: 200
+            span: right
+
+        job_type_id:
+            tab: Details
+            label: Job type
+            type: dropdown
+            span: left
+            placeholder: -- select --
+
+        is_active:
+            tab: Details
+            label: Active
+            type: switch
+            default: true
+            span: right
+
+        funding:
+            tab: Details
+            label: Funding
+            type: taglist
+            mode: relation
+            nameFrom: title
+            span: left
+            placeholder: -- select one or more --
+
+        work_modes:
+            tab: Details
+            label: Work modes
+            type: taglist
+            mode: relation
+            nameFrom: title
+            span: right
+            placeholder: -- select one or more --
+
+        job_functions:
+            tab: Details
+            label: Main functions
+            type: taglist
+            mode: relation
+            nameFrom: title
+            span: left
+            placeholder: -- select one or more --
+
+        career_stages:
+            tab: Details
+            label: Career stages
+            type: taglist
+            mode: relation
+            nameFrom: title
+            span: right
+            placeholder: -- select one or more --
+
+        work_physical_presence:
+            tab: Details
+            label: Work physical presence
+            type: relation
+            nameFrom: title
+            span: left
+            emptyOption: -- select --
+
+        experience:
+            tab: Details
+            label: Experience
+            span: left
+
+        degree:
+            tab: Details
+            label: Degree
+            span: right
+
+        salary:
+            tab: Details
+            label: Salary
+            span: left
+
+        vacancies:
+            tab: Details
+            label: Vacancies
+            type: number
+            span: right
+            default: 1
+
+        start_date:
+            tab: Details
+            label: Start date
+            type: datepicker
+            mode: date
+            span: left
+
+        end_date:
+            tab: Details
+            label: End date
+            type: datepicker
+            mode: date
+            span: right
+            commentAbove: Optional — leave empty for an open-ended posting.
+
+        tags:
+            tab: Details
+            label: Tags
+            type: taglist
+            mode: string
+            separator: comma
+            span: right
+            customTags: true
+            placeholder: type tags, comma separated
+
+        user:
+            tab: Details
+            label: Posted by
+            type: relation
+            nameFrom: name
+            select: concat(name, ' <', email, '>')
+            span: left
+            placeholder: -- select user --
+
+        key_responsibilities:
+            tab: Responsibilities
+            label: Key responsibilities
+            type: repeater
+            prompt: Add responsibility
+            titleFrom: text
+            form:
+                fields:
+                    text:
+                        label: Responsibility
+                        type: textarea
+                        size: small
+
+        country_id:
+            tab: Location & contact
+            label: Country
+            type: dropdown
+            span: left
+            placeholder: -- select a country --
+            commentAbove: Only countries enabled in RainLab.Location are listed.
+
+        location:
+            tab: Location & contact
+            label: City
+            span: right
+
+        latitude:
+            tab: Location & contact
+            label: Latitude
+            type: number
+            step: any
+            span: left
+
+        longitude:
+            tab: Location & contact
+            label: Longitude
+            type: number
+            step: any
+            span: right
+
+        email:
+            tab: Location & contact
+            label: Contact email
+            span: left
+
+        contact_person:
+            tab: Location & contact
+            label: Contact person
+            span: right
+
+        apply_via:
+            tab: Location & contact
+            label: How to apply
+            type: dropdown
+            default: platform
+            span: left
+            commentAbove: Choose whether applicants message via the platform or are redirected to an external page.
+
+        website:
+            tab: Location & contact
+            label: External application website
+            type: text
+            span: right
+            placeholder: https://example.org/apply
+            commentAbove: Required when "How to apply" is set to "Redirect to external website".
+            trigger:
+                action: show
+                field: apply_via
+                condition: value[website]

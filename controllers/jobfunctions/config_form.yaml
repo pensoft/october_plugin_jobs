@@ -1,0 +1,12 @@
+name: Main functions
+form: $/pensoft/jobs/models/jobfunction/fields.yaml
+modelClass: Pensoft\Jobs\Models\JobFunction
+defaultRedirect: pensoft/jobs/jobfunctions
+create:
+    title: New Main functions
+    redirect: pensoft/jobs/jobfunctions/update/:id
+    redirectClose: pensoft/jobs/jobfunctions
+update:
+    title: Edit Main functions
+    redirect: pensoft/jobs/jobfunctions
+    redirectClose: pensoft/jobs/jobfunctions

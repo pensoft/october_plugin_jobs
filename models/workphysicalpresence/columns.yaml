@@ -1,0 +1,6 @@
+columns:
+    id: { label: ID, invisible: true }
+    sort_order: { label: Order, sortable: true }
+    title: { label: Title, searchable: true }
+    is_active: { label: Active, type: switch }
+    created_at: { label: Created, type: datetime, invisible: true }

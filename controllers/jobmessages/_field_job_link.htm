@@ -1,0 +1,7 @@
+<?php if ($model->job): ?>
+    <a href="<?= e(Backend::url('pensoft/jobs/jobs/update/' . $model->job->id)) ?>" style="font-weight:600;">
+        <?= e($model->job->title) ?>
+    </a>
+<?php else: ?>
+    <span style="color:#9aa3ad;">— deleted job —</span>
+<?php endif ?>

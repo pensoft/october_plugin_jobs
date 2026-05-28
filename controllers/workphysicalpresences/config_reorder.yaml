@@ -1,0 +1,3 @@
+title: Reorder Work physical presence
+nameFrom: title
+modelClass: Pensoft\Jobs\Models\WorkPhysicalPresence

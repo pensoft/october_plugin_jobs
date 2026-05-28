@@ -1,0 +1,12 @@
+name: Career stages
+form: $/pensoft/jobs/models/careerstage/fields.yaml
+modelClass: Pensoft\Jobs\Models\CareerStage
+defaultRedirect: pensoft/jobs/careerstages
+create:
+    title: New Career stages
+    redirect: pensoft/jobs/careerstages/update/:id
+    redirectClose: pensoft/jobs/careerstages
+update:
+    title: Edit Career stages
+    redirect: pensoft/jobs/careerstages
+    redirectClose: pensoft/jobs/careerstages
